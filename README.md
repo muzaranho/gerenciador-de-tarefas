@@ -2,7 +2,9 @@
 
 Lista de tarefas em React que guarda tudo no navegador, com página de detalhes para cada tarefa.
 
-![Lista de tarefas](docs/preview.jpg)
+**[Ver demonstração](https://muzaranho.github.io/gerenciador-de-tarefas/)**
+
+[![Lista de tarefas](docs/preview.jpg)](https://muzaranho.github.io/gerenciador-de-tarefas/)
 
 ## Funcionalidades
 

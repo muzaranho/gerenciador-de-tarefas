@@ -14,7 +14,7 @@ const router = createBrowserRouter([
     path: "/task",
     element: <TaskPage />,
   },
-]);
+], { basename: import.meta.env.BASE_URL });
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
